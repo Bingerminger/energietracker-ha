@@ -53,10 +53,10 @@ Because sign-in is on:
 
 **Sensors without YAML:** with the integration
 [Bingerminger/energietracker-integration](https://github.com/Bingerminger/energietracker-integration),
-a custom repository: from Home Assistant 2026.11 in the built-in Marketplace,
-which needs a GitHub connection once for custom repositories; up to 2026.10
-in HACS. It asks for the address shown under **Connections → Home Assistant**
-and the read key.
+in the HACS default list: search for **Energietracker** in the built-in
+Marketplace (Home Assistant 2026.11 or later) or, up to 2026.10, in HACS. It
+asks for the address shown under **Connections → Home Assistant** and the read
+key.
 
 The step-by-step guide is in the handbook:
 [Connecting Energietracker with Home Assistant](https://github.com/Bingerminger/energietracker/blob/main/docs/en/anleitungen/home-assistant.md).
