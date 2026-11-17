@@ -6,9 +6,10 @@
 contracts and bills, sign-in with your Home Assistant users, data in Home
 Assistant backups.
 
-- **Sensors without YAML:** the integration from the Marketplace or HACS,
-  [energietracker-integration](https://github.com/Bingerminger/energietracker-integration)
-  creates them.
+- **Sensors without YAML:** the integration from the Marketplace (formerly
+  HACS), [energietracker-integration](https://github.com/Bingerminger/energietracker-integration),
+  creates them. Search for **Energietracker** there; on Home Assistant 2026.3
+  to 2026.10 use HACS instead and search the same way.
 - **Your AI in the home network (new in 3.12):** an AI program reaches the
   interface only through a port you open under Configuration → Network, not
   through Ingress. Off by default.
@@ -47,9 +48,10 @@ Questions and bugs: [issues of the main project](https://github.com/Bingerminger
 Verträge und Rechnungen deines Zuhauses, Anmeldung mit deinen
 Home-Assistant-Benutzern, Daten in den Sicherungen von Home Assistant.
 
-- **Sensoren ohne YAML:** die Integration aus dem Marketplace oder HACS,
-  [energietracker-integration](https://github.com/Bingerminger/energietracker-integration)
-  legt sie an.
+- **Sensoren ohne YAML:** die Integration aus dem Marketplace (ehemals HACS),
+  [energietracker-integration](https://github.com/Bingerminger/energietracker-integration),
+  legt sie an. Dort nach **Energietracker** suchen; in Home Assistant 2026.3
+  bis 2026.10 heißt der Weg HACS, ebenfalls über die Suche.
 - **Deine KI im Heimnetz (neu in 3.12):** Ein KI-Programm erreicht die
   Schnittstelle nur über einen Port, den du unter Konfiguration → Netzwerk
   freigibst, nicht über Ingress. Ab Werk aus.
