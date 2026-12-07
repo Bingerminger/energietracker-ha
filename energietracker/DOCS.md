@@ -13,7 +13,9 @@ The complete handbook is also inside the app (**Help**).
 
 1. Add the repository `https://github.com/Bingerminger/energietracker-ha`:
    **Settings → Apps → Install app**, menu **⋮ → Repositories**.
-2. Install **Energietracker** and start it.
+2. Install **Energietracker** and start it. On the **Info** tab, switch on
+   **Show in sidebar** (it is off after installing) and **Auto update** (see
+   [Updates](#updates)).
 3. Open it from the sidebar (**Energietracker**) or with **Open Web UI**.
 
 The assistant starts by itself and asks one question per step. At **Look or

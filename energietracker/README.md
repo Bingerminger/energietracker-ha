@@ -36,15 +36,17 @@ runs entirely in your browser, with invented sample households.
 
 ## Get started
 
-1. **Install** and **start** the app, then open **Energietracker** in the
-   sidebar. The assistant asks a few short questions; **View a sample
-   household** shows everything first, and you can leave it again.
-2. **Add the sensors:** in the **Marketplace**, search for **Energietracker**
+1. **Install** and **start** the app. On its **Info** tab (**Settings → Apps →
+   Energietracker**), switch on **Show in sidebar**.
+2. **Turn on automatic updates:** on the same tab, switch on **Auto update**.
+   Home Assistant then waits at least one day after a new version and makes a
+   backup before each update.
+3. **Open Energietracker** in the sidebar (or with **Open Web UI**). The
+   assistant asks a few short questions; **View a sample household** shows
+   everything first, and you can leave it again.
+4. **Add the sensors:** in the **Marketplace**, search for **Energietracker**
    and download the integration. On Home Assistant 2026.3 to 2026.10 the same
    search is in HACS.
-3. **Turn on automatic updates:** **Settings → Apps → Energietracker**, tab
-   **Info**, switch on **Auto update**. Home Assistant then waits at least one
-   day after a release and makes a backup before each update.
 
 **Like Energietracker? A star on GitHub helps others find it:**
 [github.com/Bingerminger/energietracker](https://github.com/Bingerminger/energietracker).

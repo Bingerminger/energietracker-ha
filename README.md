@@ -31,8 +31,8 @@ to Home Assistant OS as an app (formerly "add-on"). The button above adds it.
 Or by hand: **Settings → Apps → Install app**, menu **⋮ → Repositories**, add
 `https://github.com/Bingerminger/energietracker-ha`.
 
-**Turn on automatic updates:** **Settings → Apps → Energietracker**, tab
-**Info**, switch on **Auto update**.
+**After installing:** **Settings → Apps → Energietracker**, tab **Info**,
+switch on **Show in sidebar**, and **Auto update** to stay current.
 
 ## Apps
 
@@ -89,9 +89,9 @@ Von Hand: unter **Einstellungen → Apps** den App-Store öffnen, im Menü
 **⋮ → Repositories** die Adresse
 `https://github.com/Bingerminger/energietracker-ha` hinzufügen.
 
-**Automatische Updates einschalten:** **Einstellungen → Apps →
-Energietracker**, im Reiter **Info** den Schalter für automatische Updates
-einschalten (englisch „Auto update“).
+**Nach der Installation:** **Einstellungen → Apps → Energietracker**, im
+Reiter **Info** **In Seitenleiste anzeigen** einschalten, dazu **Automatische
+Updates**, damit die App aktuell bleibt.
 
 Die App nutzt das normale Image `ghcr.io/bingerminger/energietracker`
 (amd64 und arm64), ihre Version ist die Energietracker-Version.
