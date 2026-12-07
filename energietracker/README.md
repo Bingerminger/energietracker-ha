@@ -29,7 +29,7 @@ you.
 **Made for Home Assistant OS:** opens in the sidebar, signs you in with your
 Home Assistant users, keeps its data in Home Assistant backups.
 
-![The overview answers first: what needs doing, money back or not, more or less than last year](https://bingerminger.github.io/energietracker/assets/img/screens/uebersicht.en.webp)
+![Will I get money back? The balance per contract, measured and expected at settlement. Sample household, all figures invented.](https://bingerminger.github.io/energietracker/assets/img/screens/saldo.en.webp)
 
 **Try it first:** the [demo](https://bingerminger.github.io/energietracker/demo/)
 runs entirely in your browser, with invented sample households.
