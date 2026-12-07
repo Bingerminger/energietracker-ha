@@ -8,8 +8,8 @@ name: Energietracker
 version: "3.13.0"
 slug: energietracker
 description: >-
-  Your home's energy costs: meter readings in, refund or back-payment,
-  tariff check and notice deadlines out. Self-hosted, no cloud.
+  Your energy costs under control: refund or back-payment, bill check, tariff
+  switch and deadlines for electricity, gas, water, heat and PV. Self-hosted.
 url: https://github.com/Bingerminger/energietracker
 # Multi-arch manifest (linux/amd64 + linux/arm64); the Supervisor pulls the
 # platform of the host, no {arch} placeholder needed.
@@ -17,8 +17,7 @@ image: ghcr.io/bingerminger/energietracker
 arch:
   - aarch64
   - amd64
-# New in Home Assistant OS; marked experimental until the first reports are in.
-stage: experimental
+# No `stage`: the app is stable (the default) since Energietracker 3.14.0.
 # The image brings its own init: since 3.10.0 a small start script runs as
 # PID 1, starts nginx and php-fpm, reaps their children and ends the container
 # when one of them stops (the watchdog then restarts the app).

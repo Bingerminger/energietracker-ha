@@ -4,12 +4,7 @@
 readings in; refund or back-payment, tariff check, notice deadlines and a
 forecast out. This app runs the regular Energietracker image
 (`ghcr.io/bingerminger/energietracker`) inside Home Assistant and puts it in
-the sidebar.
-
-> **New since Energietracker 3.5.0.** The app is marked *experimental* until
-> the first reports from Home Assistant OS are in. The program inside is the
-> same as in every Docker installation. Feedback is welcome:
-> [issues](https://github.com/Bingerminger/energietracker/issues).
+the sidebar. The program inside is the same as in every Docker installation.
 
 Auf Deutsch: [Anleitung im Handbuch](https://github.com/Bingerminger/energietracker/blob/main/docs/anleitungen/home-assistant.md#als-app-in-home-assistant-os).
 The complete handbook is also inside the app (**Help**).
@@ -21,8 +16,17 @@ The complete handbook is also inside the app (**Help**).
 2. Install **Energietracker** and start it.
 3. Open it from the sidebar (**Energietracker**) or with **Open Web UI**.
 
-**Try with sample data** on the start page shows right away what everything
-looks like; your own data is not lost.
+The assistant starts by itself and asks one question per step. At **Look or
+set up**, **View a sample household** shows right away what everything looks
+like; **Leave** takes you back to the state before.
+
+## Updates
+
+**Turn on automatic updates:** **Settings → Apps → Energietracker**, tab
+**Info**, switch on **Auto update**. Home Assistant then waits at least one day
+after a new version is released and makes a backup before each update.
+Without it, new versions appear on the **Settings** page and under
+**Settings → System → Updates**, and you install them yourself.
 
 ## Sign-in
 
@@ -57,6 +61,13 @@ in the default list of the Marketplace (formerly HACS): search for
 **Energietracker** in the Marketplace. On Home Assistant 2026.3 to 2026.10 use
 HACS instead and search the same way. The integration asks for the
 address shown under **Connections → Home Assistant** and the read key.
+
+**Your history comes along (since 3.14):** in Home Assistant open **History**,
+choose your meters and the period, then **⋮ → Download data**. In the app,
+**Settings → Data and backup → Move from another app** takes over that file:
+meters and readings, for several meters at once, with a preview and a backup
+first. You add the contracts afterwards. Guide:
+[Move from another app](https://github.com/Bingerminger/energietracker/blob/main/docs/en/anleitungen/umzug.md).
 
 The step-by-step guide is in the handbook:
 [Connecting Energietracker with Home Assistant](https://github.com/Bingerminger/energietracker/blob/main/docs/en/anleitungen/home-assistant.md).
@@ -94,6 +105,11 @@ The app mounts Home Assistant’s `/share` folder. **Its watched inbox folder is
   than 10 MB) to `fehler/`. The folder names are the same in every language.
 - Files younger than 10 seconds wait (a copy might still be running), at most
   20 files per run.
+- **Do not create these folders over the network.** A folder created through
+  Samba share belongs to `root`, and the app cannot write in it. Then it reads
+  nothing from the inbox folder, and the inbox shows a note. Delete such a
+  subfolder over the network, the app creates it again on the next move; a
+  restart of the app gives the `posteingang` folder itself back to the app.
 
 Supplier mail by email works through Home Assistant’s IMAP integration; the
 template is in the handbook
@@ -104,8 +120,8 @@ It has not been tested in a running Home Assistant yet; reports are welcome.
 
 - The data lives in the app's own storage (`/data` inside the container).
   **Home Assistant backups include it;** restoring such a backup brings it back.
-- Inside the app, **Settings → Data and backup → Backup & restore →
-  Download JSON backup** saves everything in one file; snapshots are kept
+- Inside the app, **Settings → Data and backup → Backup and restore →
+  Download backup** saves everything in one JSON file; snapshots are kept
   before risky steps.
 - **Sign-in data (persons, token, keys) is not part of the JSON backup,** only
   of the Home Assistant backup. The same goes for a webhook ID or token of the
@@ -116,9 +132,10 @@ It has not been tested in a running Home Assistant yet; reports are welcome.
 
 ## Moving from a Docker installation
 
-1. In the old installation: **Settings → Data and backup → Backup &
-   restore → Download JSON backup** (up to 3.11: **Settings → Data**).
-2. In the app: same card, **Import backup…** with that file. Uploads through
+1. In the old installation: **Settings → Data and backup → Backup and
+   restore → Download backup** (up to 3.13: **Download JSON backup**; up to
+   3.11 under **Settings → Data**).
+2. In the app: same card, **Restore a backup…** with that file. Uploads through
    Ingress are streamed, so large backups with receipts work (up to 256 MB).
 3. Create a new token under **Connections → Home Assistant** (and a read key
    under **Connections → Keys**) and change the address in Home Assistant's
@@ -138,7 +155,7 @@ ports** and enter a free port, for example `8095`. The address is then
 app knows no person there: the push needs its token, the calendar link its
 key. The interface itself stays in the sidebar.
 
-**Your AI in the home network (since 3.12):** an AI program reaches the
+**Your AI in the home network:** an AI program reaches the
 interface (`/api/mcp`) only through this port, not through Ingress. It is off
 by default; an administrator switches it on under **Connections → AI
 assistants (MCP)** and creates an AI key there. Guide:
