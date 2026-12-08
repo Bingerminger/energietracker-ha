@@ -5,7 +5,7 @@
 # version below must match an image tag; it moves with every Energietracker
 # release.
 name: Energietracker
-version: "3.13.0"
+version: "3.14.0"
 slug: energietracker
 description: >-
   Your energy costs under control: refund or back-payment, bill check, tariff
