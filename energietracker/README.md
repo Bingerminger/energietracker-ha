@@ -1,33 +1,60 @@
 # Energietracker
 
-**Your home's energy costs in Home Assistant:** meter readings in; refund or
-back-payment, tariff check, notice deadlines and a forecast out.
-Self-hosted, no cloud, open source (AGPL).
+**Home Assistant measures, Energietracker settles the bill.** Advance
+payment, bill, switching and your rights for electricity, gas, water, heat
+and PV, right in your sidebar. Self-hosted, no account, your data stays with
+you.
 
 ![Supports aarch64 Architecture][aarch64-shield]
 ![Supports amd64 Architecture][amd64-shield]
 
-- **Opens in the sidebar;** Home Assistant users sign in automatically.
-- **Readings by hand, by CSV or pushed from Home Assistant;** values such as
-  the balance and the forecast go back as sensors.
-- **Sensors without YAML:** the integration from the Marketplace (formerly
-  HACS), [energietracker-integration](https://github.com/Bingerminger/energietracker-integration),
-  creates them. Search for **Energietracker** there; on Home Assistant 2026.3
-  to 2026.10 use HACS instead and search the same way.
-- **Your AI in the home network (new in 3.12):** an AI program reaches the
-  interface only through a port you open under Configuration → Network, not
-  through Ingress. Off by default.
-- **Reports to Home Assistant by itself:** due appointments, deadlines,
-  warnings and new documents, without setup; supplier mail as PDF into `/share`.
-- **“What if?”:** see at once what a cold winter, insulation or a switch costs
-  or saves; evaluations by calendar year or by billing year, as on your bill.
-- **Flexibility with a traffic light:** when power is cheap, when the sun
-  shines, and how many euros a year shifting each appliance brings.
-- **Nine utilities:** gas, electricity, water, district heating, heating oil,
-  pellets, PV feed-in, PV generation and heat; seven languages.
+![Energietracker: Home Assistant measures, Energietracker settles the bill](https://bingerminger.github.io/energietracker/assets/img/vorschau.en.png)
 
-Documentation: see the **Documentation** tab.
-Project: [github.com/Bingerminger/energietracker](https://github.com/Bingerminger/energietracker).
+- **Will I get money back?** The balance per contract: measured up to the
+  last reading, expected at the bill, with a range and a suggested advance
+  payment.
+- **Is the bill right?** **Check a bill** recalculates your supplier’s bill
+  section by section. The inbox reads supplier mail as a PDF and shows the
+  passage behind every value.
+- **No missed deadline:** To do gathers deadlines, appointments and mail.
+  Energietracker reports them to Home Assistant as notifications by itself.
+- **Readings arrive by themselves:** daily or per quarter hour from Home
+  Assistant. Your history moves in too: meters and readings from the Home
+  Assistant history, with a preview and a backup first.
+- **Sensors without YAML:** balance, consumption, forecast and days since the
+  reading per meter, plus To do, from the
+  [Energietracker integration](https://my.home-assistant.io/redirect/hacs_repository/?owner=Bingerminger&repository=energietracker-integration&category=integration)
+  in the Marketplace (formerly HACS).
+
+**Made for Home Assistant OS:** opens in the sidebar, signs you in with your
+Home Assistant users, keeps its data in Home Assistant backups.
+
+![Will I get money back? The balance per contract, measured and expected at settlement. Sample household, all figures invented.](https://bingerminger.github.io/energietracker/assets/img/screens/saldo.en.webp)
+
+**Try it first:** the [demo](https://bingerminger.github.io/energietracker/demo/)
+runs entirely in your browser, with invented sample households.
+
+## Get started
+
+1. **Install** and **start** the app. On its **Info** tab (**Settings → Apps →
+   Energietracker**), switch on **Show in sidebar**.
+2. **Turn on automatic updates:** on the same tab, switch on **Auto update**.
+   Home Assistant then waits at least one day after a new version and makes a
+   backup before each update.
+3. **Open Energietracker** in the sidebar (or with **Open Web UI**). The
+   assistant asks a few short questions; **View a sample household** shows
+   everything first, and you can leave it again.
+4. **Add the sensors:** in the **Marketplace**, search for **Energietracker**
+   and download the integration. On Home Assistant 2026.3 to 2026.10 the same
+   search is in HACS.
+
+**Like Energietracker? A star on GitHub helps others find it:**
+[github.com/Bingerminger/energietracker](https://github.com/Bingerminger/energietracker).
+
+Auf Deutsch: [Anleitung im Handbuch](https://github.com/Bingerminger/energietracker/blob/main/docs/anleitungen/home-assistant.md#als-app-in-home-assistant-os).
+
+Everything else is on the **Documentation** tab. Nine utilities, seven
+languages, open source (AGPL).
 
 [aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 [amd64-shield]: https://img.shields.io/badge/amd64-yes-green.svg
