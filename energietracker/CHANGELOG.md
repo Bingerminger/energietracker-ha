@@ -4,6 +4,13 @@ The app version is the Energietracker version it runs. What changed in the
 program itself is in the
 [Energietracker changelog](https://github.com/Bingerminger/energietracker/blob/main/CHANGELOG.en.md).
 
+## 3.14.0
+
+- Runs Energietracker 3.14.0 (`ghcr.io/bingerminger/energietracker:3.14.0`). What changed:
+  [release notes](https://github.com/Bingerminger/energietracker/releases/tag/v3.14.0).
+- **The app is no longer experimental.** New README and documentation: what it does at a glance, pictures, the
+  demo, and after installing: switch on **Show in sidebar** (off by default) and **Auto update**.
+
 ## 3.13.0
 
 - Runs Energietracker 3.13.0 (`ghcr.io/bingerminger/energietracker:3.13.0`). What changed:
