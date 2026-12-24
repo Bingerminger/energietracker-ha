@@ -138,7 +138,8 @@ It has not been tested in a running Home Assistant yet; reports are welcome.
    restore → Download backup** (up to 3.13: **Download JSON backup**; up to
    3.11 under **Settings → Data**).
 2. In the app: same card, **Restore a backup…** with that file. Uploads through
-   Ingress are streamed, so large backups with receipts work (up to 256 MB).
+   Ingress are streamed, so large backups with receipts work (since 3.15.0 up
+   to 1 GB, before 256 MB).
 3. Create a new token under **Connections → Home Assistant** (and a read key
    under **Connections → Keys**) and change the address in Home Assistant's
    `rest_command` and sensors (or in the integration) to the one the app
